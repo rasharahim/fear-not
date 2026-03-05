@@ -55,15 +55,17 @@
 
   <!-- Dark Room -->
   <a-box 
-      position="-1 1 -5"
-      color="black">
-  </a-box>
+    position="-1 1 -5"
+    color="black"
+    class="clickable"
+    id="darkRoomBox">
+</a-box>
 
-  <a-text
-      value="Dark Room"
-      position="-1 2 -5"
-      align="center">
-  </a-text>
+<a-text
+    value="Dark Room"
+    position="-1 2 -5"
+    align="center">
+</a-text>
 
 
   <!-- Height Fear -->
@@ -122,6 +124,10 @@
 
 
 </a-scene>
-
+<script>
+document.querySelector("#darkRoomBox").addEventListener("click", function () {
+    window.location.href = "darkroom.html";
+});
+</script>
 </body>
 </html>
